@@ -282,13 +282,13 @@ document.addEventListener('DOMContentLoaded', function () {
          winner = winnerOnBoard(getBoard());
          if (winner > 0) {
             disableDropButtons();
-            if (winner === 1) {
-               document.getElementById('instructions').textContent = 'You win!\u{a0} Play again?';
-            } else if (winner === 2) {
-               document.getElementById('instructions').textContent = 'I win!\u{a0} Play again?';
-            } else {
-               document.getElementById('instructions').textContent = 'It\'s a draw.\u{a0} Play again?';
-            }
+            document.getElementById('instructions').textContent = (
+               winner === 1
+               ? 'You win!'
+               : winner === 2
+               ? 'I win!'
+               : 'It\'s a draw.'
+            ) + '\u{a0} Play again?';
             disableDropButtons();
          } else {
             playerToMoveNext = playerToMoveNext === 1 ? 2 : 1;
@@ -299,13 +299,13 @@ document.addEventListener('DOMContentLoaded', function () {
                winner = winnerOnBoard(getBoard());
                if (winner > 0) {
                   disableDropButtons();
-                  if (winner === 1) {
-                     document.getElementById('instructions').textContent = 'You win!\u{a0} Play again?';
-                  } else if (winner === 2) {
-                     document.getElementById('instructions').textContent = 'I win!\u{a0} Play again?';
-                  } else {
-                     document.getElementById('instructions').textContent = 'It\'s a draw.\u{a0} Play again?';
-                  }
+                  document.getElementById('instructions').textContent = (
+                     winner === 1
+                     ? 'You win!'
+                     : winner === 2
+                     ? 'I win!'
+                     : 'It\'s a draw.'
+                  ) + '\u{a0} Play again?';
                   disableDropButtons();
                } else {
                   playerToMoveNext = playerToMoveNext === 1 ? 2 : 1;
