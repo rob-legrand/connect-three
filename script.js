@@ -289,7 +289,6 @@ document.addEventListener('DOMContentLoaded', function () {
                ? 'I win!'
                : 'It\'s a draw.'
             ) + '\u{a0} Play again?';
-            disableDropButtons();
          } else {
             playerToMoveNext = playerToMoveNext === 1 ? 2 : 1;
             fixDropButtons();
@@ -306,7 +305,6 @@ document.addEventListener('DOMContentLoaded', function () {
                      ? 'I win!'
                      : 'It\'s a draw.'
                   ) + '\u{a0} Play again?';
-                  disableDropButtons();
                } else {
                   playerToMoveNext = playerToMoveNext === 1 ? 2 : 1;
                   fixDropButtons();
