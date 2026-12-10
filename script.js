@@ -283,11 +283,11 @@ document.addEventListener('DOMContentLoaded', function () {
          if (winner > 0) {
             disableDropButtons();
             if (winner === 1) {
-               document.getElementById('instructions').textContent = 'You win!\u00a0 Play again?';
+               document.getElementById('instructions').textContent = 'You win!\u{a0} Play again?';
             } else if (winner === 2) {
-               document.getElementById('instructions').textContent = 'I win!\u00a0 Play again?';
+               document.getElementById('instructions').textContent = 'I win!\u{a0} Play again?';
             } else {
-               document.getElementById('instructions').textContent = 'It\'s a draw.\u00a0 Play again?';
+               document.getElementById('instructions').textContent = 'It\'s a draw.\u{a0} Play again?';
             }
             disableDropButtons();
          } else {
@@ -300,11 +300,11 @@ document.addEventListener('DOMContentLoaded', function () {
                if (winner > 0) {
                   disableDropButtons();
                   if (winner === 1) {
-                     document.getElementById('instructions').textContent = 'You win!\u00a0 Play again?';
+                     document.getElementById('instructions').textContent = 'You win!\u{a0} Play again?';
                   } else if (winner === 2) {
-                     document.getElementById('instructions').textContent = 'I win!\u00a0 Play again?';
+                     document.getElementById('instructions').textContent = 'I win!\u{a0} Play again?';
                   } else {
-                     document.getElementById('instructions').textContent = 'It\'s a draw.\u00a0 Play again?';
+                     document.getElementById('instructions').textContent = 'It\'s a draw.\u{a0} Play again?';
                   }
                   disableDropButtons();
                } else {
